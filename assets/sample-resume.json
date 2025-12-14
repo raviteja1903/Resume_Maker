@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "name": "Asha Patel",
+    "title": "Frontend Engineer",
+    "summary": "Frontend engineer with 5+ years building accessible, performant React and React Native apps. Skilled in TypeScript, design systems, and cross-platform UI implementation.",
+    "initials": "AP"
+  },
+  {
+    "id": "2",
+    "name": "Ravi Kumar",
+    "title": "Product Designer",
+    "summary": "Product Designer focused on user-centered interfaces, prototyping, and design systems. Experience working across web and mobile products.",
+    "initials": "RK"
+  }
+]
